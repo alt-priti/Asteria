@@ -1,0 +1,20 @@
+ASTERIA  /  SKY DATA & CREDITS
+
+The interactive map is a J2000 equatorial star chart, not a live view from your location. The apparent brightness, star sizes, star surfaces, atmospheric glows, nebula backdrop and travel effects are artistic. Distant specks in the backdrop are not individual catalog objects. A personal name does not change a scientific designation.
+
+Star catalog
+HYG Database v4.1, David Nash / Astronexus and contributors. Positions, spectra, distance estimates, Hipparcos identifiers, constellation membership, and common names (including IAU names). The Sun is omitted. Distances converted from parsecs to light-years; unreliable distance placeholders are suppressed. Condensed and repacked for this viewer. Catalog data and its adaptations are made available under CC BY-SA 4.0.
+https://github.com/astronexus/HYG-Database/tree/main/hyg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Bright star cross-references
+HR and alternate designations and visual magnitudes for matched objects: Hoffleit, D. and Warren, Jr., W. H. (1991), The Bright Star Catalog, 5th Revised Edition (Preliminary Version), BSC5P. This work has made use of data obtained from the High Energy Astrophysics Science Archive Research Center (HEASARC), provided by NASA's Goddard Space Flight Center. No affiliation or endorsement is implied.
+https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html
+
+Constellation figures
+IAU and Sky & Telescope, Alan MacRobert et al., CC BY 4.0, via the Hipparcos-ID transcription by Dominic Ford (2015–2025). The IAU figures have been adapted: split Serpens paths were merged, an identifier updated, Orion simplified, and simple original paths drawn for Mensa and Microscopium. These lines are visual guides, not official boundaries.
+https://www.iau.org/public/themes/constellations/
+https://github.com/dcf21/constellation-stick-figures
+https://creativecommons.org/licenses/by/4.0/
+
+Original illustrations generated for this project; these are not NASA photographs. Icons: Lucide (ISC). Type: DM Sans and Space Grotesk (SIL Open Font License). Fonts bundled via Fontsource. See each installed package for its license.
