@@ -1,0 +1,21 @@
+{
+  "note": "Pinned identities of the original generated artwork and complete star catalog. Regenerate with `node scripts/build-source-zip.mjs --update-assets` only if you intentionally replace an asset.",
+  "files": {
+    "public/images/nebula.jpg": {
+      "bytes": 290262,
+      "sha256": "335d235245128e6a42ca01ffbd039d0165d41e3c0d4b089d20fd08a68703e4c6"
+    },
+    "public/images/rigel.jpg": {
+      "bytes": 279270,
+      "sha256": "2ee44bf07330ace92a0ce68ec8f817a15d0b517f4baeea6b83b709481101b267"
+    },
+    "public/images/betelgeuse.jpg": {
+      "bytes": 231550,
+      "sha256": "d45a761cd2cce77f49e62b75b995193cedf16db0a3658aadb8532f43e020a56c"
+    },
+    "public/catalog.bin": {
+      "bytes": 2842704,
+      "sha256": "ba55af1d316bce63b3c8c441db78e6bbc97678eccb53e3cbb69c695c9a531b5f"
+    }
+  }
+}
